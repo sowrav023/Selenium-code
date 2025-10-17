@@ -3,11 +3,11 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="Learn_Selenium.selenium_QA.TestSelenium01">
+      <class name="Learn_Selenium.selenium_QA.TestSelenium02">
         <methods>
-          <include name="test_Selenium01"/>
+          <include name="test_Selenium02"/>
         </methods>
-      </class> <!-- Learn_Selenium.selenium_QA.TestSelenium01 -->
+      </class> <!-- Learn_Selenium.selenium_QA.TestSelenium02 -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->
